@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/hello.gd" id="1_hello"]
+
+[node name="Hello" type="Node2D" unique_id=1010274675]
+script = ExtResource("1_hello")
+
+[node name="HelloLabel" type="Label" parent="." unique_id=1196982290]
+offset_left = 40.0
+offset_top = 40.0
+text = "Hello,Agent!"
