@@ -9,3 +9,7 @@ script = ExtResource("1_hello")
 offset_left = 40.0
 offset_top = 40.0
 text = "Hello,Agent!"
+
+[node name="BlinkTimer" type="Timer" parent="."]
+wait_time = 0.5
+autostart = true
